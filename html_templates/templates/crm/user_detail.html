@@ -18,9 +18,8 @@
                                         <p class="mb-1 pt-2 text-bold">Position: {{ user.position }}</p>
                                         <p class="mb-1 pt-2 text-bold">Joined the team on: {{ user.date_joined | date:"d M Y, H:i" }}</p>
                                         <p class="mb-1 pt-2 text-bold">Last login on: {{ user.last_login | date:"d M Y, H:i" }}</p>
-                                        <p class="mb-1 pt-2 text-bold">Is staff: {{ user.is_staff }}</p>
                                         <br>
-                                        <div class="d-flex">
+                                        <div class="d-flex mt-auto">
                                             <a href="{% url 'html_templates:user-delete' pk=user.id %}"
                                                class="btn btn-danger link-to-page"
                                                style="margin-right: 10px;">Delete</a>
